@@ -1,0 +1,2444 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/FS-logo.png",
+                "alt": "Franciscan Square"
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Dine With Us",
+                            "url": "{{page:dine}}"
+                        }
+                    },
+                    "title": "Dine With Us"
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Skate With Us",
+                            "url": "{{page:skate}}"
+                        }
+                    },
+                    "title": "Skate With Us"
+                }
+            ],
+            "items_2": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Stay With Us",
+                            "url": "{{page:stay}}"
+                        }
+                    },
+                    "title": "Stay With Us"
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Plan Your Visit",
+                            "url": "{{page:visit}}"
+                        }
+                    },
+                    "title": "Plan Your Visit"
+                }
+            ],
+            "items_3": [
+                {
+                    "link_url": "#",
+                    "text": "About Us",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Happenings at The Square",
+                                    "url": "{{page:events}}"
+                                }
+                            },
+                            "title": "Happenings at The Square"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "University Connection",
+                                    "url": "{{page:campus}}"
+                                }
+                            },
+                            "title": "University Connection"
+                        }
+                    ],
+                    "sub_items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Grow With Us",
+                                    "url": "{{page:tenants}}"
+                                }
+                            },
+                            "title": "Grow With Us"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Live Here",
+                                    "url": "{{page:residential}}"
+                                }
+                            },
+                            "title": "Live Here"
+                        }
+                    ],
+                    "sub_items_3": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "News",
+                                    "url": "{{page:news}}"
+                                }
+                            },
+                            "title": "News"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Connect With Us",
+                                    "url": "{{page:contact}}"
+                                }
+                            },
+                            "title": "Connect With Us"
+                        }
+                    ]
+                }
+            ],
+            "link_url_2": "#",
+            "links": [
+                {
+                    "link_url": "https://www.facebook.com/franciscansquare",
+                    "title": "Facebook",
+                    "uk_icon": "icon: facebook; ratio: 1.5"
+                },
+                {
+                    "link_url": "https://www.instagram.com/franciscansquare/",
+                    "title": "Instagram",
+                    "uk_icon": "icon: instagram; ratio: 1.5"
+                }
+            ],
+            "items_4": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Home",
+                            "url": "{{page:index}}"
+                        }
+                    },
+                    "title": "Home"
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Dine With Us",
+                            "url": "{{page:dine}}"
+                        }
+                    },
+                    "title": "Dine With Us"
+                }
+            ],
+            "items_5": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Skate With Us",
+                            "url": "{{page:skate}}"
+                        }
+                    },
+                    "title": "Skate With Us"
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Stay With Us",
+                            "url": "{{page:stay}}"
+                        }
+                    },
+                    "title": "Stay With Us"
+                }
+            ],
+            "items_6": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Plan Your Visit",
+                            "url": "{{page:visit}}"
+                        }
+                    }
+                }
+            ],
+            "items_7": [
+                {
+                    "link_url": "#",
+                    "text": "About Us",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Happenings at The Square",
+                                    "url": "{{page:events}}"
+                                }
+                            },
+                            "title": "Happenings at The Square"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "University Connection",
+                                    "url": "{{page:campus}}"
+                                }
+                            },
+                            "title": "University Connection"
+                        }
+                    ],
+                    "sub_items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Grow With Us",
+                                    "url": "{{page:tenants}}"
+                                }
+                            },
+                            "title": "Grow With Us"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Live Here",
+                                    "url": "{{page:residential}}"
+                                }
+                            },
+                            "title": "Live Here"
+                        }
+                    ],
+                    "sub_items_3": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "News",
+                                    "url": "{{page:news}}"
+                                }
+                            },
+                            "title": "News"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Connect With Us",
+                                    "url": "{{page:contact}}"
+                                }
+                            },
+                            "title": "Connect With Us"
+                        }
+                    ]
+                }
+            ],
+            "buttons": [
+                {
+                    "link_url": "https://www.facebook.com/franciscansquare",
+                    "css_class": "uk-icon-button uk-margin-small-right",
+                    "uk_icon": "facebook",
+                    "title": "Facebook"
+                },
+                {
+                    "link_url": "https://www.instagram.com/franciscansquare/",
+                    "css_class": "uk-icon-button",
+                    "uk_icon": "instagram",
+                    "title": "Instagram"
+                }
+            ]
+        },
+        "footer": {
+            "items": [
+                {
+                    "image": {
+                        "$img": "images/bottom1.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "image": {
+                        "$img": "images/bottom2.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "image": {
+                        "$img": "images/bottom3.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "image": {
+                        "$img": "images/bottom4.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "image": {
+                        "$img": "images/bottom5.jpg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "image": {
+                        "$img": "images/bottom6.jpg",
+                        "alt": ""
+                    }
+                }
+            ],
+            "items_2": [
+                {
+                    "css_class": "uk-visible@m",
+                    "image": {
+                        "$img": "images/footer-logo-vertical.png",
+                        "alt": "Franciscan Square"
+                    },
+                    "heading": "Dining",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Dine With Us",
+                                    "url": "{{page:dine}}"
+                                }
+                            }
+                        }
+                    ],
+                    "heading_2": "The Inn",
+                    "sub_items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Stay With Us",
+                                    "url": "{{page:stay}}"
+                                }
+                            }
+                        }
+                    ],
+                    "sub_items_3": [
+                        {
+                            "link_url": "https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&ssob=BLBWI0004G&cid=BLBWI0004G:google:gmb:36171",
+                            "text": "Best Western Plus The Inn <br>and Suites at Franciscan Square"
+                        }
+                    ],
+                    "sub_items_4": [
+                        {
+                            "item": "Direct: <a href=\"tel:7407928050\" title=\"740.792.8050\">740.792.8050</a>"
+                        },
+                        {
+                            "item": "Reservations: <a href=\"tel:18007807234\" title=\"1.800.780.7234\">1.800.780.7234</a>"
+                        }
+                    ],
+                    "heading_3": "Events",
+                    "sub_items_5": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Plan Your Stay",
+                                    "url": "{{page:visit}}"
+                                }
+                            },
+                            "title": "Plan Your Stay"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Upcoming Events",
+                                    "url": "{{page:events}}"
+                                }
+                            },
+                            "title": "Upcoming Events"
+                        }
+                    ],
+                    "heading_4": "Expansion",
+                    "sub_items_6": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Tenant Spaces",
+                                    "url": "{{page:tenants}}"
+                                }
+                            },
+                            "title": "Tenant Spaces"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Residential",
+                                    "url": "{{page:residential}}"
+                                }
+                            },
+                            "title": "Residential"
+                        }
+                    ],
+                    "sub_items_7": [
+                        {
+                            "item": "Direct: <a href=\"tel:7402845853\" title=\"740.284.5853\">740.284.5853</a>"
+                        }
+                    ],
+                    "heading_5": "The Rink",
+                    "sub_items_8": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Skate With Us",
+                                    "url": "{{page:skate}}"
+                                }
+                            }
+                        }
+                    ],
+                    "sub_items_9": [
+                        {
+                            "item": "Direct: <a href=\"tel:7402845853\" title=\"740.284.5853\">740.284.5853</a>"
+                        }
+                    ]
+                },
+                {
+                    "css_class": "uk-text-center uk-hidden@m",
+                    "image": {
+                        "$img": "images/footer-logo-vertical.png",
+                        "alt": "Franciscan Square"
+                    },
+                    "heading": "Dining",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Dine With Us",
+                                    "url": "{{page:dine}}"
+                                }
+                            }
+                        }
+                    ],
+                    "heading_2": "The Inn",
+                    "sub_items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Stay With Us",
+                                    "url": "{{page:stay}}"
+                                }
+                            }
+                        }
+                    ],
+                    "sub_items_3": [
+                        {
+                            "link_url": "https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&ssob=BLBWI0004G&cid=BLBWI0004G:google:gmb:36171",
+                            "text": "Best Western Plus The Inn <br>and Suites at Franciscan Square"
+                        }
+                    ],
+                    "sub_items_4": [
+                        {
+                            "item": "Direct: <a href=\"tel:7407928050\" title=\"740.792.8050\">740.792.8050</a>"
+                        },
+                        {
+                            "item": "Reservations: <a href=\"tel:18007807234\" title=\"1.800.780.7234\">1.800.780.7234</a>"
+                        }
+                    ],
+                    "heading_3": "Events",
+                    "sub_items_5": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Plan Your Stay",
+                                    "url": "{{page:visit}}"
+                                }
+                            },
+                            "title": "Plan Your Stay"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Upcoming Events",
+                                    "url": "{{page:events}}"
+                                }
+                            },
+                            "title": "Upcoming Events"
+                        }
+                    ],
+                    "heading_4": "Expansion",
+                    "sub_items_6": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Tenant Spaces",
+                                    "url": "{{page:tenants}}"
+                                }
+                            },
+                            "title": "Tenant Spaces"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Residential",
+                                    "url": "{{page:residential}}"
+                                }
+                            },
+                            "title": "Residential"
+                        }
+                    ],
+                    "sub_items_7": [
+                        {
+                            "item": "Direct: <a href=\"tel:7402845853\" title=\"740.284.5853\">740.284.5853</a>"
+                        }
+                    ],
+                    "heading_5": "The Rink",
+                    "sub_items_8": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Skate With Us",
+                                    "url": "{{page:skate}}"
+                                }
+                            }
+                        }
+                    ],
+                    "sub_items_9": [
+                        {
+                            "item": "Direct: <a href=\"tel:7402845853\" title=\"740.284.5853\">740.284.5853</a>"
+                        }
+                    ]
+                }
+            ],
+            "links": [
+                {
+                    "link_url": "https://www.facebook.com/franciscansquare",
+                    "uk_icon": "icon: facebook; ratio: 1.2",
+                    "title": "Facebook"
+                },
+                {
+                    "link_url": "https://www.instagram.com/franciscansquare/",
+                    "uk_icon": "icon: instagram; ratio: 1.2",
+                    "title": "Instagram"
+                }
+            ],
+            "link": {
+                "$link": {
+                    "title": "200 Franciscan Square, Steubenville, OH 43952 USA",
+                    "url": "https://maps.app.goo.gl/pdsCTQUfk4LPevFt5"
+                }
+            },
+            "text": "Copyright",
+            "text_2": "2026",
+            "text_3": "Franciscan Square |",
+            "link_2": {
+                "$link": {
+                    "title": "Privacy Policy",
+                    "url": "#"
+                }
+            },
+            "link_3": {
+                "$link": {
+                    "title": "Site by Frankel:",
+                    "url": "https://frankelagency.com"
+                }
+            }
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "Restaurants, shops, residences, a place to stay and a seasonal ice rink, all together at Franciscan Square.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "background_image": {
+                        "$img": "images/hero.jpg",
+                        "alt": ""
+                    },
+                    "aria_label": "Friends gathering at Franciscan Square",
+                    "css_class": "uk-width-1-2@m uk-text-contrast",
+                    "css_class_2": "uk-display-inline-block headline",
+                    "heading": "<em>Gather around.</em><br>Franciscan Square",
+                    "text": "<p>Dining, skating, celebrations and a place to stay&mdash;all steps from Franciscan University. The place for families, friends, and yet-to-be friends.</p>",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Plan Your Visit",
+                                    "url": "{{page:visit}}"
+                                }
+                            },
+                            "title": "Plan Your Visit"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Upcoming Events",
+                                    "url": "{{page:events}}"
+                                }
+                            },
+                            "title": "Upcoming Events"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "intro",
+                    "image": {
+                        "$img": "images/home-ribbon01.png",
+                        "alt": ""
+                    },
+                    "heading": "Where Will You Start?",
+                    "text": "Dine &middot; Skate &middot; Stay &middot; Celebrate",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 1000;",
+                            "link_url": "{{page:dine}}",
+                            "image": {
+                                "$img": "images/icon1.svg",
+                                "alt": ""
+                            },
+                            "text": "Dine With Us"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 1350;",
+                            "link_url": "{{page:skate}}",
+                            "image": {
+                                "$img": "images/icon2.svg",
+                                "alt": ""
+                            },
+                            "text": "Skate With Us"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "animation": "cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 1700;",
+                            "link_url": "{{page:stay}}",
+                            "image": {
+                                "$img": "images/icon3.svg",
+                                "alt": ""
+                            },
+                            "text": "Stay With Us"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 2050;",
+                            "link_url": "{{page:events}}",
+                            "image": {
+                                "$img": "images/icon4.svg",
+                                "alt": ""
+                            },
+                            "text": "Celebrate With Us"
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Plan Your Visit",
+                            "url": "{{page:visit}}"
+                        }
+                    },
+                    "images": [
+                        {
+                            "image": {
+                                "$img": "images/home01.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-position-top-left uk-visible@l home-photo01"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/home02.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-position-bottom-right uk-visible@l home-photo02"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "upcoming_events",
+                    "heading": "Happenings at The Square",
+                    "text": "<p>There&rsquo;s always something fun going on at Franciscan Square&mdash;family nights at The Rink, seasonal celebrations and community gatherings all year long.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "See Upcoming Events",
+                            "url": "{{page:events}}"
+                        }
+                    },
+                    "image": {
+                        "$img": "images/img-events.png",
+                        "alt": "Child celebrating at an event"
+                    }
+                },
+                {
+                    "acf_fc_layout": "slider",
+                    "image": {
+                        "$img": "images/home-ribbon02.png",
+                        "alt": ""
+                    },
+                    "heading": "Your Next Great Memory Awaits",
+                    "text": "Good food, good friends and good times&mdash;right in the heart of Steubenville.",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/carosel-1.jpg",
+                                "alt": "Friends dining on the patio"
+                            },
+                            "heading": "Dine",
+                            "text": "Grab a bite and gather around the table."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/carosel-2.jpg",
+                                "alt": "Skaters at The Rink"
+                            },
+                            "heading": "Skate",
+                            "text": "Lace up at The Rink at Franciscan Square."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/carosel-3.jpg",
+                                "alt": "Father and son sharing a meal"
+                            },
+                            "heading": "Celebrate",
+                            "text": "Make the moments that matter."
+                        }
+                    ],
+                    "links": [
+                        {
+                            "css_class": "uk-position-bottom-left uk-text-primary",
+                            "link_url": "#",
+                            "uk_slider_item": "previous",
+                            "aria_label": "Previous",
+                            "uk_icon": "icon: arrow-left; ratio: 1.5"
+                        },
+                        {
+                            "css_class": "uk-position-bottom-right uk-text-primary",
+                            "link_url": "#",
+                            "uk_slider_item": "next",
+                            "aria_label": "Next",
+                            "uk_icon": "icon: arrow-right; ratio: 1.5"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "numbers",
+                    "background_image": {
+                        "$img": "images/background-home-img.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Plan Your Perfect Day",
+                    "items": [
+                        {
+                            "text": "1",
+                            "heading": "Dine",
+                            "text_2": "Start with a meal at one of our restaurants."
+                        },
+                        {
+                            "text": "2",
+                            "heading": "Skate",
+                            "text_2": "Take a spin around The Rink."
+                        },
+                        {
+                            "text": "3",
+                            "heading": "Stay",
+                            "text_2": "Rest up at The Inn and do it all again."
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Plan Your Visit",
+                            "url": "{{page:visit}}"
+                        }
+                    },
+                    "images": [
+                        {
+                            "image": {
+                                "$img": "images/home03.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-position-center-left uk-visible@l home-photo03"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/home02.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-position-bottom-right uk-visible@l home-photo04"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "reviews",
+                    "heading": "Good Times at The Square",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/goodtimes-1.png",
+                                "alt": ""
+                            },
+                            "text": "Lorem ipsum dolor sit amet."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/goodtimes-2.png",
+                                "alt": ""
+                            },
+                            "text": "Lorem ipsum dolor sit amet."
+                        },
+                        {
+                            "image": {
+                                "$img": "images/goodtimes-3.png",
+                                "alt": ""
+                            },
+                            "text": "Lorem ipsum dolor sit amet."
+                        }
+                    ],
+                    "link": {
+                        "$link": {
+                            "title": "Plan Your Visit",
+                            "url": "{{page:visit}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "faq",
+                    "heading": "Frequently Asked Questions",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Where is Franciscan Square?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Franciscan Square is located at 200 Franciscan Square, Steubenville, OH 43952&mdash;across the street from the lower campus entrance of Franciscan University of Steubenville.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Is there parking?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "When is The Rink open?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>The Rink is open seasonally while weather allows. Visit the <a href=\"{{page:skate}}\">Skate With Us</a> page for hours, admission and booking.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "How do I book a room at The Inn?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Book online with <a href=\"https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&amp;ssob=BLBWI0004G&amp;cid=BLBWI0004G:google:gmb:36171\" target=\"_blank\" rel=\"noopener\">Best Western</a>, call the hotel directly at <a href=\"tel:7407928050\">740.792.8050</a>, or call reservations at <a href=\"tel:18007807234\">1.800.780.7234</a>.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "404": {
+            "title": "Page Not Found",
+            "slug": "page-not-found",
+            "type": "page",
+            "excerpt": "The page you were looking for could not be found at Franciscan Square.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "page_title",
+                    "heading": "Page Not Found"
+                },
+                {
+                    "acf_fc_layout": "content",
+                    "heading": "Sorry!",
+                    "heading_2": "The page you were trying to reach does not exist.",
+                    "text": "<p><a href=\"{{page:index}}\" class=\"uk-button uk-button-primary\">Return home?</a></p>"
+                }
+            ]
+        },
+        "campus": {
+            "title": "University Connection",
+            "slug": "campus",
+            "type": "page",
+            "excerpt": "Franciscan Square and its connection to the neighboring university campus.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "background_image": {
+                        "$img": "images/fus.jpg",
+                        "alt": ""
+                    },
+                    "heading": "<em style=\"line-height:.95em;\">Rooted in Community</em>Steps from Campus",
+                    "text": "<p>At Franciscan Square, we&rsquo;re proud to be more than a neighbor. We&rsquo;re a natural extension of the Franciscan University of Steubenville campus. Located across the street from the University&rsquo;s lower campus entrance, The Square was designed to reflect the spirit of Franciscan hospitality while offering a vibrant and convenient space for visitors, faculty and the local community.</p>"
+                },
+                {
+                    "acf_fc_layout": "block_1",
+                    "heading": "Our Story",
+                    "text": "<p>Our story is deeply rooted with Franciscan University. Developed through a shared vision between the University, local leaders and our team, The Square serves as a welcoming gateway to both campus life and the City of Steubenville.</p> <p>Whether you&rsquo;re here to attend a conference, a campus tour, to visit your student or simply explore the town, we invite you to make The Square part of your journey.</p> <p><a href=\"{{page:visit}}\" class=\"uk-button uk-button-primary\" title=\"Plan Your Visit\">Plan Your Visit</a></p>",
+                    "image": {
+                        "$img": "images/campus-ourstory.jpg",
+                        "alt": "Franciscan University campus at sunset"
+                    }
+                },
+                {
+                    "acf_fc_layout": "features",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/first-campus.png",
+                                "alt": "Students studying on campus"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/second-campus.png",
+                                "alt": "Students at a picnic table"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/third-campus.png",
+                                "alt": "Franciscan University chapel"
+                            }
+                        }
+                    ],
+                    "text": "For more about the University&rsquo;s programs, mission and upcoming events, visit:",
+                    "text_2": "<p><a href=\"https://franciscan.edu\" target=\"_blank\" rel=\"noopener\" class=\"uk-button uk-button-primary\" title=\"Franciscan.edu\">Franciscan.edu</a></p>"
+                },
+                {
+                    "acf_fc_layout": "faq",
+                    "heading": "Visiting Campus",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "How far is Franciscan Square from campus?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>The Square is located across the street from the University&rsquo;s lower campus entrance.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Where can families stay during campus visits?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Best Western Plus The Inn and Suites at Franciscan Square is right on site. <a href=\"{{page:stay}}\">Learn more about The Inn</a>.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Where can we eat near campus?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Several restaurants are located right here at The Square. <a href=\"{{page:dine}}\">See dining options</a>.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "contact": {
+            "title": "Connect With Us",
+            "slug": "contact",
+            "type": "page",
+            "excerpt": "Contact Franciscan Square about events, leasing, stays or renting The Rink.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_3",
+                    "background_image": {
+                        "$img": "images/contact-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Your Inquiries are Invited",
+                    "text": "Questions about hosting your next event? Inquiries on renting out The Rink? Looking to build your business at The Square? There&rsquo;s so much possibility at Franciscan Square. Please reach out to learn more.",
+                    "heading_2": "We'd Love To Connect"
+                },
+                {
+                    "acf_fc_layout": "map",
+                    "embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.402952401323!2d-80.627648624269!3d40.37776107144582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8834302d107cf74d%3A0xd9d3422c29fd2d25!2sFranciscan%20University%20of%20Steubenville!5e0!3m2!1sen!2sus!4v1741121968397!5m2!1sen!2sus",
+                    "heading": "Franciscan Square",
+                    "text": "200 Franciscan Square<br> Steubenville, OH 43952",
+                    "text_2": "<strong>Retail/Office/Housing Development/Events</strong><br> Phil Rook, Director of Real Estate Development<br> <a href=\"mailto:name@example.com\" class=\"uk-link-reset\" title=\"Email Phil Rook\">name@example.com</a>"
+                }
+            ]
+        },
+        "dine": {
+            "title": "Dine With Us",
+            "slug": "dine",
+            "type": "page",
+            "excerpt": "Restaurants and outdoor dining at Franciscan Square.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_4",
+                    "background_image": {
+                        "$img": "images/hero-dine.jpg",
+                        "alt": ""
+                    },
+                    "heading": "<em>Gather around.</em><br>Dine With Us",
+                    "text": "<p>From a quick bite between classes to dinner with the whole family, there&rsquo;s a seat for you at Franciscan Square.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "See Dining Options",
+                            "url": "#dine"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "text_content",
+                    "heading": "Good Food, Good Company",
+                    "text": "<p>Whether you&rsquo;re visiting campus, warming up after a skate or meeting friends for the evening, our restaurants make it easy to gather around the table.</p>",
+                    "text_2": "<p><a href=\"{{page:visit}}\" class=\"uk-button uk-button-primary\" title=\"Plan Your Visit\">Plan Your Visit</a></p>"
+                },
+                {
+                    "acf_fc_layout": "dining_options",
+                    "heading": "Dining at The Square",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.</p>",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/home-3.jpg",
+                                "alt": ""
+                            },
+                            "heading": "Restaurant Name",
+                            "text": "Short description of the restaurant, cuisine and hours.",
+                            "text_2": "<p><a href=\"#\" class=\"uk-button uk-button-contrast\" title=\"View Menu\">View Menu</a></p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/carosel-1.jpg",
+                                "alt": ""
+                            },
+                            "heading": "Restaurant Name",
+                            "text": "Short description of the restaurant, cuisine and hours.",
+                            "text_2": "<p><a href=\"#\" class=\"uk-button uk-button-contrast\" title=\"View Menu\">View Menu</a></p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/hero-dine.jpg",
+                                "alt": ""
+                            },
+                            "heading": "Restaurant Name",
+                            "text": "Short description of the restaurant, cuisine and hours.",
+                            "text_2": "<p><a href=\"#\" class=\"uk-button uk-button-contrast\" title=\"View Menu\">View Menu</a></p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "faq",
+                    "heading": "Dining FAQs",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Do the restaurants take reservations?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Is there outdoor seating?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Can I host a private party?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Yes! <a href=\"{{page:contact}}\">Connect with us</a> to talk about hosting your next event at The Square.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "event": {
+            "title": "Family Night at The Rink",
+            "slug": "family-night-at-the-rink",
+            "type": "event",
+            "excerpt": "Family Night at The Rink, an outdoor ice-skating event at Franciscan Square.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "body",
+                    "image": {
+                        "$img": "images/fs-hero.jpg",
+                        "alt": "Family Night at The Rink"
+                    },
+                    "heading": "Family Night at The Rink",
+                    "text": "<span class=\"date\">Month 00, 2026</span>",
+                    "text_2": "<p>Hot chocolate, firepits and skating under the lights&mdash;bring the whole family for a night at The Rink.</p> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p> <p><a href=\"{{page:skate}}\" class=\"uk-button uk-button-primary\" title=\"Book Now\">Book Now</a> &nbsp; <a href=\"{{page:events}}\" class=\"read-more\">&larr; ALL EVENTS</a></p>"
+                }
+            ]
+        },
+        "events": {
+            "title": "Happenings at The Square",
+            "slug": "events",
+            "type": "page",
+            "excerpt": "See upcoming events and happenings at Franciscan Square.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_5",
+                    "background_image": {
+                        "$img": "images/hero-events.jpg",
+                        "alt": ""
+                    },
+                    "heading": "<em>Celebrate</em><br>Happenings at The Square",
+                    "text": "<p>Family nights, seasonal celebrations and community gatherings&mdash;there&rsquo;s always something happening at Franciscan Square.</p>",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Upcoming Events",
+                                    "url": "#events"
+                                }
+                            },
+                            "title": "Upcoming Events"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Host an Event",
+                                    "url": "{{page:contact}}"
+                                }
+                            },
+                            "title": "Host an Event"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "intro_2",
+                    "image": {
+                        "$img": "images/events-ribbon01.png",
+                        "alt": ""
+                    },
+                    "heading": "Your Next Great Memory Awaits",
+                    "text": "<p>The place for families, friends, and yet-to-be friends. Here&rsquo;s where you can easily stay in the loop and see how to make the most of your visit.</p>",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1000;",
+                            "image": {
+                                "$img": "images/icon1.svg",
+                                "alt": ""
+                            },
+                            "text": "Food &amp; Drink"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1350;",
+                            "image": {
+                                "$img": "images/icon2.svg",
+                                "alt": ""
+                            },
+                            "text": "On the Ice"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1700;",
+                            "image": {
+                                "$img": "images/icon3.svg",
+                                "alt": ""
+                            },
+                            "text": "Seasonal Fun"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 2050;",
+                            "image": {
+                                "$img": "images/icon4.svg",
+                                "alt": ""
+                            },
+                            "text": "Community"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "featured_events",
+                    "heading": "Featured Events",
+                    "text": "<p>You&rsquo;re invited! Check out our most popular events.</p>",
+                    "items": [
+                        {
+                            "link_url": "{{page:event}}",
+                            "image": {
+                                "$img": "images/fs-hero.jpg",
+                                "alt": "Family Night at The Rink"
+                            },
+                            "heading": "Family Night at The Rink",
+                            "text": "Month 00, 2026"
+                        },
+                        {
+                            "link_url": "{{page:event}}",
+                            "image": {
+                                "$img": "images/home-2.jpg",
+                                "alt": "Holiday Lights at The Square"
+                            },
+                            "heading": "Holiday Lights at The Square",
+                            "text": "Month 00, 2026"
+                        },
+                        {
+                            "link_url": "{{page:event}}",
+                            "image": {
+                                "$img": "images/home-1.jpg",
+                                "alt": "Winter Open Skate"
+                            },
+                            "heading": "Winter Open Skate",
+                            "text": "Month 00, 2026"
+                        }
+                    ],
+                    "links": [
+                        {
+                            "css_class": "uk-position-bottom-left uk-text-primary",
+                            "link_url": "#",
+                            "uk_slider_item": "previous",
+                            "aria_label": "Previous",
+                            "uk_icon": "icon: arrow-left; ratio: 1.5"
+                        },
+                        {
+                            "css_class": "uk-position-bottom-right uk-text-primary",
+                            "link_url": "#",
+                            "uk_slider_item": "next",
+                            "aria_label": "Next",
+                            "uk_icon": "icon: arrow-right; ratio: 1.5"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "upcoming_events_2",
+                    "heading": "Upcoming Events",
+                    "text": "There&rsquo;s so many upcoming events. Come check it out, invite the family, your friends - there&rsquo;s something for everyone.",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/fs-hero.jpg",
+                                "alt": "Family Night at The Rink"
+                            },
+                            "text": "<strong>Family Night at The Rink</strong><br>Month 00, 2026",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:event}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/home-2.jpg",
+                                "alt": "Holiday Lights at The Square"
+                            },
+                            "text": "<strong>Holiday Lights at The Square</strong><br>Month 00, 2026",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:event}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/home-1.jpg",
+                                "alt": "Winter Open Skate"
+                            },
+                            "text": "<strong>Winter Open Skate</strong><br>Month 00, 2026",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:event}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/carosel-1.jpg",
+                                "alt": "Patio Night"
+                            },
+                            "text": "<strong>Patio Night</strong><br>Month 00, 2026",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:event}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/hero-events.jpg",
+                                "alt": "Community Celebration"
+                            },
+                            "text": "<strong>Community Celebration</strong><br>Month 00, 2026",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:event}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/carosel-3.jpg",
+                                "alt": "Birthday Party Weekend"
+                            },
+                            "text": "<strong>Birthday Party Weekend</strong><br>Month 00, 2026",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:event}}"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "bottom",
+                    "image": {
+                        "$img": "images/community-2.png",
+                        "alt": "String lights over Franciscan Square"
+                    },
+                    "heading": "Host Your Event at The Square",
+                    "text": "<p>Birthday parties, team outings, company gatherings and more&mdash;let us help you plan an event your guests won&rsquo;t forget.</p> <p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-primary\" title=\"Connect With Us\">Connect With Us</a></p>"
+                }
+            ]
+        },
+        "news": {
+            "title": "News",
+            "slug": "news",
+            "type": "page",
+            "excerpt": "The latest news from Franciscan Square.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_6",
+                    "image": {
+                        "$img": "images/news-hero.jpg",
+                        "alt": "Smiling guest at Franciscan Square"
+                    }
+                },
+                {
+                    "acf_fc_layout": "news",
+                    "heading": "Your Next Great Memory Awaits",
+                    "text": "The place for families, friends, and yet-to-be friends.",
+                    "text_2": "There&rsquo;s always something fun going on at Franciscan Square. Here&rsquo;s where you can easily stay in the loop and see how to make the most of your visit.",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "All",
+                                    "url": "{{page:news}}"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Events",
+                                    "url": "{{page:news}}"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "The Rink",
+                                    "url": "{{page:news}}"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "The Inn",
+                                    "url": "{{page:news}}"
+                                }
+                            }
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "image": {
+                                "$img": "images/news-hero.jpg",
+                                "alt": "The Rink Opens for the Season"
+                            },
+                            "link_url": "{{page:news-post}}",
+                            "aria_label": "The Rink Opens for the Season",
+                            "link": {
+                                "$link": {
+                                    "title": "The Rink Opens for the Season",
+                                    "url": "{{page:news-post}}"
+                                }
+                            },
+                            "title": "The Rink Opens for the Season",
+                            "text": "<p>Opening day is almost here! Here&rsquo;s everything you need to know before you lace up this winter.</p>",
+                            "link_2": {
+                                "$link": {
+                                    "title": "READ MORE",
+                                    "url": "{{page:news-post}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/home-2.jpg",
+                                "alt": "Holiday Lights Return to The Square"
+                            },
+                            "link_url": "{{page:news-post}}",
+                            "aria_label": "Holiday Lights Return to The Square",
+                            "link": {
+                                "$link": {
+                                    "title": "Holiday Lights Return to The Square",
+                                    "url": "{{page:news-post}}"
+                                }
+                            },
+                            "title": "Holiday Lights Return to The Square",
+                            "text": "<p>Bring the family for an evening under the lights with hot chocolate, music and more.</p>",
+                            "link_2": {
+                                "$link": {
+                                    "title": "READ MORE",
+                                    "url": "{{page:news-post}}"
+                                }
+                            }
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/inn-13.jpg",
+                        "alt": "Planning a Campus Visit? Start Here"
+                    },
+                    "link_url": "{{page:news-post}}",
+                    "link": {
+                        "$link": {
+                            "title": "Planning a Campus Visit? Start Here",
+                            "url": "{{page:news-post}}"
+                        }
+                    },
+                    "text_3": "<p>Where to stay, eat and explore when you visit Franciscan University.</p>",
+                    "link_2": {
+                        "$link": {
+                            "title": "READ MORE",
+                            "url": "{{page:news-post}}"
+                        }
+                    }
+                }
+            ]
+        },
+        "news-post": {
+            "title": "The Rink Opens for the Season",
+            "slug": "the-rink-opens-for-the-season",
+            "type": "post",
+            "excerpt": "The Rink opens for the season at Franciscan Square.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "body",
+                    "image": {
+                        "$img": "images/news-hero.jpg",
+                        "alt": "The Rink Opens for the Season"
+                    },
+                    "heading": "The Rink Opens for the Season",
+                    "text": "<span class=\"date\">Month 00, 2026</span>",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore. <a href=\"{{page:skate}}\">Skate With Us</a> or <a href=\"{{page:events}}\">Upcoming Events</a>.</p> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p> <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p> <p><a href=\"{{page:news}}\" class=\"read-more\">&larr; BACK TO NEWS</a></p>"
+                }
+            ]
+        },
+        "residential": {
+            "title": "Live Here",
+            "slug": "residential",
+            "type": "page",
+            "excerpt": "Residential living at Franciscan Square, close to dining, shops and events.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "background_image": {
+                        "$img": "images/residential-hero.jpg",
+                        "alt": ""
+                    },
+                    "aria_label": "Family walking together",
+                    "css_class": "uk-width-2-5@m uk-text-contrast",
+                    "css_class_2": "uk-display-inline-block",
+                    "heading": "Live Here",
+                    "text": "<p>A walkable neighborhood with dining, recreation and campus right outside your door.</p>",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "#live"
+                                }
+                            },
+                            "title": "Learn More"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Connect With Us",
+                                    "url": "{{page:contact}}"
+                                }
+                            },
+                            "title": "Connect With Us"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "intro_3",
+                    "heading": "Life at The Square",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur.</p>",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/icon1.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>Dining Nearby</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon2.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>The Rink</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon3.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>Steps to Campus</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon4.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>Community Events</p>"
+                        }
+                    ],
+                    "heading_2": "Homes at Franciscan Square",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p>",
+                    "image": {
+                        "$img": "images/background-residential.jpg",
+                        "alt": "Rendering of residential homes at Franciscan Square"
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "Connect With Us",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "features_2",
+                    "heading": "A Neighborhood to Call Home",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/community-1.png",
+                                "alt": "Family dining on a patio"
+                            },
+                            "text": "Patio dining with neighbors"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/community-2.png",
+                                "alt": "String lights over The Square"
+                            },
+                            "text": "Evenings under the lights"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/community-3.png",
+                                "alt": "Aerial view of Franciscan Square"
+                            },
+                            "text": "Everything within walking distance"
+                        }
+                    ],
+                    "text": "<p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-primary\" title=\"Connect With Us\">Connect With Us</a></p>"
+                }
+            ]
+        },
+        "skate": {
+            "title": "Skate With Us",
+            "slug": "skate",
+            "type": "page",
+            "excerpt": "Skate at The Rink at Franciscan Square: open skate, rentals, pricing, parties and hockey.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_7",
+                    "background_image": {
+                        "$img": "images/skate-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "<em>Good Day</em><br>for a Skate",
+                    "text": "<p>The Rink at Franciscan Square is the place to lace up, warm up by the firepits and make memories all season long.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Book Now",
+                            "url": "#book"
+                        }
+                    },
+                    "link_2": {
+                        "$link": {
+                            "title": "Birthday Parties",
+                            "url": "{{asset:images/birthday-party-flier-2024.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "intro_4",
+                    "images": [
+                        {
+                            "image": {
+                                "$img": "images/skate01.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-position-top-left uk-visible@l",
+                            "style": "width:200px;"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/skate02.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-position-top-right uk-visible@l",
+                            "style": "width:200px; z-index:1;"
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/skate-ribbon01.png",
+                        "alt": ""
+                    },
+                    "image_2": {
+                        "$img": "images/the-rink.png",
+                        "alt": "The Rink at Franciscan Square"
+                    },
+                    "heading": "Skate With Us",
+                    "text": "Open seasonally while weather allows",
+                    "text_2": "<p>Bring the whole family for open skate, gather your team for a private rental or celebrate a birthday on the ice.</p>",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1550;",
+                            "image": {
+                                "$img": "images/skate-icon1.svg",
+                                "alt": ""
+                            },
+                            "heading": "Open Skate",
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur.</p>"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1850;",
+                            "image": {
+                                "$img": "images/skate-icon2.svg",
+                                "alt": ""
+                            },
+                            "heading": "Location",
+                            "text": "<p>200 Franciscan Square, Steubenville, OH 43952</p>"
+                        }
+                    ],
+                    "image_3": {
+                        "$img": "images/skate-icon3.svg",
+                        "alt": ""
+                    },
+                    "heading_2": "Skate Rentals",
+                    "text_3": "<p>Lorem ipsum dolor sit amet.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Book Now",
+                            "url": "#book"
+                        }
+                    },
+                    "link_2": {
+                        "$link": {
+                            "title": "Birthday Parties",
+                            "url": "{{asset:images/birthday-party-flier-2024.pdf}}"
+                        }
+                    },
+                    "heading_3": "Family Night",
+                    "text_4": "Hot chocolate, firepits, birthday parties",
+                    "video_url": "{{asset:images/the_rink_-_family_night_-_draft_2 (720p).mp4}}",
+                    "text_5": "Your browser does not support the video tag."
+                },
+                {
+                    "acf_fc_layout": "content_2"
+                },
+                {
+                    "acf_fc_layout": "text_content_2",
+                    "image": {
+                        "$img": "images/skate-ribbon02.png",
+                        "alt": ""
+                    },
+                    "heading": "Admission &amp; Rentals",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed.</p>",
+                    "heading_2": "Admission",
+                    "heading_3": "$00",
+                    "heading_4": "Skate Rental",
+                    "heading_5": "$00",
+                    "heading_6": "Private Rink Rental",
+                    "heading_7": "$00",
+                    "text_2": "The Rink is open seasonally while weather allows. Check back in as the temperature drops this fall for our anticipated Opening Day! Make sure you check out one of our fun seasonal events happening at The Square."
+                },
+                {
+                    "acf_fc_layout": "groups",
+                    "heading": "Bring Your Group",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/section-rink.jpg",
+                                "alt": "Skaters on The Rink at night"
+                            },
+                            "heading": "Private Rentals",
+                            "text": "<p>Reserve The Rink for your team, school, church or company.</p>",
+                            "text_2": "<p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-contrast\" title=\"Inquire\">Inquire</a></p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/section-skates.jpg",
+                                "alt": "Lacing up ice skates"
+                            },
+                            "heading": "Birthday Parties",
+                            "text": "<p>Celebrate on the ice with friends, family and hot chocolate.</p>",
+                            "text_2": "<p><a href=\"{{asset:images/birthday-party-flier-2024.pdf}}\" target=\"_blank\" rel=\"noopener\" class=\"uk-button uk-button-contrast\" title=\"Party Details\">Party Details</a></p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "banner",
+                    "image": {
+                        "$img": "images/section-img.jpg",
+                        "alt": "Hockey players on The Rink"
+                    }
+                },
+                {
+                    "acf_fc_layout": "hockey",
+                    "heading": "Hockey at The Rink",
+                    "text": "Pick-up games, leagues and practice ice",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Contact Us",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                }
+            ]
+        },
+        "stay": {
+            "title": "Stay With Us",
+            "slug": "stay",
+            "type": "page",
+            "excerpt": "Plan a stay at Franciscan Square, steps from dining, events and The Rink.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_8",
+                    "background_image": {
+                        "$img": "images/stay-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "<em>The Inn</em><br>Stay With Us",
+                    "text": "<p>Best Western Plus The Inn and Suites at Franciscan Square puts you steps from campus, dining and The Rink.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Book Now",
+                            "url": "https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&ssob=BLBWI0004G&cid=BLBWI0004G:google:gmb:36171"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "content_3",
+                    "images": [
+                        {
+                            "image": {
+                                "$img": "images/stay-ribbon01.png",
+                                "alt": ""
+                            },
+                            "style": "width:20%;",
+                            "css_class": "uk-position-center-left uk-visible@l"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stay-ribbon02.png",
+                                "alt": ""
+                            },
+                            "style": "width:30%",
+                            "css_class": "uk-position-top-right uk-visible@l"
+                        }
+                    ],
+                    "heading": "Best Western Plus The Inn and Suites at Franciscan Square",
+                    "text": "<p>Whether you&rsquo;re here for a campus visit, a conference or a weekend away, The Inn is your home base at Franciscan Square.</p> <p>Direct: <a href=\"tel:7407928050\">740.792.8050</a> &nbsp;|&nbsp; Reservations: <a href=\"tel:18007807234\">1.800.780.7234</a></p>",
+                    "heading_2": "Amenities",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 250;",
+                            "item": "Indoor heated pool"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 500;",
+                            "item": "Fitness center"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 750;",
+                            "item": "Meeting and event space"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1000;",
+                            "item": "Suites and family rooms"
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1250;",
+                            "item": "Steps from Franciscan University"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1500;",
+                            "item": "Dining and The Rink on site"
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1750;",
+                            "item": "Amenity"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 2000;",
+                            "item": "Amenity"
+                        }
+                    ],
+                    "heading_3": "Everything Within Walking Distance",
+                    "items_5": [
+                        {
+                            "image": {
+                                "$img": "images/icon1.svg",
+                                "alt": ""
+                            },
+                            "text": "Dining"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon2.svg",
+                                "alt": ""
+                            },
+                            "text": "Skating"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon3.svg",
+                                "alt": ""
+                            },
+                            "text": "Campus"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/icon4.svg",
+                                "alt": ""
+                            },
+                            "text": "Events"
+                        }
+                    ],
+                    "items_6": [
+                        {
+                            "heading": "Queen Rooms",
+                            "text": "<p>Comfortable rooms with two queen beds&mdash;perfect for families and campus visits.</p> <p><a href=\"https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&amp;ssob=BLBWI0004G&amp;cid=BLBWI0004G:google:gmb:36171\" target=\"_blank\" rel=\"noopener\" class=\"uk-button uk-button-primary\" title=\"Book Now\">Book Now</a></p>",
+                            "image": {
+                                "$img": "images/inn-queen.jpg",
+                                "alt": "Queen Rooms at The Inn"
+                            }
+                        },
+                        {
+                            "heading": "Suites",
+                            "text": "<p>Extra space to spread out, relax and recharge after a full day at The Square.</p> <p><a href=\"https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&amp;ssob=BLBWI0004G&amp;cid=BLBWI0004G:google:gmb:36171\" target=\"_blank\" rel=\"noopener\" class=\"uk-button uk-button-primary\" title=\"Book Now\">Book Now</a></p>",
+                            "image": {
+                                "$img": "images/inn-suite.jpg",
+                                "alt": "Suites at The Inn"
+                            }
+                        },
+                        {
+                            "heading": "Meeting Space",
+                            "text": "<p>Host your next meeting, retreat or gathering right on site.</p> <p><a href=\"https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&amp;ssob=BLBWI0004G&amp;cid=BLBWI0004G:google:gmb:36171\" target=\"_blank\" rel=\"noopener\" class=\"uk-button uk-button-primary\" title=\"Book Now\">Book Now</a></p>",
+                            "image": {
+                                "$img": "images/inn-meeting.jpg",
+                                "alt": "Meeting Space at The Inn"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "gallery",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/Inn 1.jpg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/inn-13.jpg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/Inn 2.jpg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/inn-11.jpg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/Inn 5.jpg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/inn-14.jpg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/Inn 6.jpg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/pool.jpeg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/inn-img.jpg",
+                                "alt": "The Inn at Franciscan Square"
+                            }
+                        }
+                    ],
+                    "links": [
+                        {
+                            "css_class": "uk-position-center-left uk-position-small uk-hidden-hover",
+                            "link_url": "#",
+                            "uk_slider_item": "previous",
+                            "aria_label": "Previous",
+                            "uk_icon": "icon: chevron-left; ratio: 2"
+                        },
+                        {
+                            "css_class": "uk-position-center-right uk-position-small uk-hidden-hover",
+                            "link_url": "#",
+                            "uk_slider_item": "next",
+                            "aria_label": "Next",
+                            "uk_icon": "icon: chevron-right; ratio: 2"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "maps",
+                    "embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.402952401323!2d-80.627648624269!3d40.37776107144582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8834302d107cf74d%3A0xd9d3422c29fd2d25!2sFranciscan%20University%20of%20Steubenville!5e0!3m2!1sen!2sus!4v1741121968397!5m2!1sen!2sus",
+                    "heading": "Nearby",
+                    "items": [
+                        {
+                            "item": "Franciscan University of Steubenville"
+                        },
+                        {
+                            "item": "The Rink at Franciscan Square"
+                        },
+                        {
+                            "item": "Restaurants at The Square"
+                        },
+                        {
+                            "item": "Downtown Steubenville"
+                        },
+                        {
+                            "item": "Nearby attraction"
+                        },
+                        {
+                            "item": "Nearby attraction"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "faq",
+                    "heading": "Stay FAQs",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "What time is check-in and check-out?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Is parking available at The Inn?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Lorem ipsum dolor sit amet.</p>"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "How do I make a reservation?",
+                                    "url": "#"
+                                }
+                            },
+                            "text": "<p>Book online with <a href=\"https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&amp;ssob=BLBWI0004G&amp;cid=BLBWI0004G:google:gmb:36171\" target=\"_blank\" rel=\"noopener\">Best Western</a> or call <a href=\"tel:18007807234\">1.800.780.7234</a>.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "tenants": {
+            "title": "Grow With Us",
+            "slug": "tenants",
+            "type": "page",
+            "excerpt": "Bring your business to Franciscan Square. Learn about leasing and current tenants.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_9",
+                    "background_image": {
+                        "$img": "images/hero-tenant.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Grow With Us",
+                    "text": "<p>Retail, office and restaurant space at the gateway to Franciscan University and the City of Steubenville.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Connect With Us",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "stats",
+                    "items": [
+                        {
+                            "text": "Square Feet Available",
+                            "text_2": "[00,000]"
+                        },
+                        {
+                            "text": "Annual Visitors",
+                            "text_2": "[00,000]"
+                        },
+                        {
+                            "text": "Students Nearby",
+                            "text_2": "[0,000]"
+                        },
+                        {
+                            "text": "Parking Spaces",
+                            "text_2": "[000]"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "block_1",
+                    "heading": "Build Your Business at The Square",
+                    "text": "<p>Join a growing community of restaurants, shops and services steps from campus, The Inn and The Rink.</p> <p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-primary\" title=\"Inquire About Space\">Inquire About Space</a></p>",
+                    "image": {
+                        "$img": "images/tenant-img1.jpg",
+                        "alt": "Franciscan Square buildings"
+                    }
+                },
+                {
+                    "acf_fc_layout": "block_2",
+                    "heading": "A Built-In Audience",
+                    "text": "<p>Students, faculty, campus visitors, hotel guests and local families all gather here year-round.</p>",
+                    "image": {
+                        "$img": "images/people-tenant.jpg",
+                        "alt": "Students at Franciscan University"
+                    }
+                },
+                {
+                    "acf_fc_layout": "future_plans",
+                    "image": {
+                        "$img": "images/inn-12.jpg",
+                        "alt": "Aerial view of Franciscan Square and future development"
+                    }
+                },
+                {
+                    "acf_fc_layout": "block_3",
+                    "css_class": "uk-section uk-section-default",
+                    "heading": "Room to Grow",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.</p>",
+                    "height": "600",
+                    "image": {
+                        "$img": "images/beds-building.jpg",
+                        "alt": "The Inn at Franciscan Square"
+                    }
+                },
+                {
+                    "acf_fc_layout": "block_2",
+                    "heading": "Flexible Spaces",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed.</p>",
+                    "image": {
+                        "$img": "images/inn-13.jpg",
+                        "alt": "Franciscan Square plaza"
+                    }
+                },
+                {
+                    "acf_fc_layout": "testimonials",
+                    "background_image": {
+                        "$img": "images/background-home-img.jpg",
+                        "alt": ""
+                    },
+                    "heading": "What Our Tenants Say",
+                    "items": [
+                        {
+                            "text": "<p><b>Lorem ipsum dolor sit amet.</b><br>- Tenant Name</p>"
+                        },
+                        {
+                            "text": "<p><b>Lorem ipsum dolor sit amet.</b><br>- Tenant Name</p>"
+                        },
+                        {
+                            "text": "<p><b>Lorem ipsum dolor sit amet.</b><br>- Tenant Name</p>"
+                        }
+                    ],
+                    "text": "<p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-primary\" title=\"Connect With Us\">Connect With Us</a></p>"
+                },
+                {
+                    "acf_fc_layout": "block_3",
+                    "css_class": "uk-section uk-section-default uk-padding-remove-vertical",
+                    "heading": "Let&rsquo;s Talk",
+                    "text": "<p><strong>Retail/Office/Housing Development/Events</strong><br>Phil Rook, Director of Real Estate Development<br><a href=\"mailto:name@example.com\">name@example.com</a><br>Direct: <a href=\"tel:7402845853\">740.284.5853</a></p> <p><a href=\"{{page:contact}}\" class=\"uk-button uk-button-primary\" title=\"Connect With Us\">Connect With Us</a></p>",
+                    "height": "650",
+                    "image": {
+                        "$img": "images/inn-14.jpg",
+                        "alt": "Inside The Inn"
+                    }
+                }
+            ]
+        },
+        "visit": {
+            "title": "Plan Your Visit",
+            "slug": "visit",
+            "type": "page",
+            "excerpt": "Plan your visit to Franciscan Square with directions, parking and things to do.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_10",
+                    "background_image": {
+                        "$img": "images/visit-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "<em>where will you start?</em><br>Plan Your Visit",
+                    "text": "<p>Dine, skate, stay and explore&mdash;here&rsquo;s everything you need to make the most of your time at Franciscan Square.</p>",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Dine",
+                                    "url": "#dine"
+                                }
+                            },
+                            "title": "Dine"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Skate",
+                                    "url": "#skate"
+                                }
+                            },
+                            "title": "Skate"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Stay",
+                                    "url": "#stay"
+                                }
+                            },
+                            "title": "Stay"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Events",
+                                    "url": "#events"
+                                }
+                            },
+                            "title": "Events"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "intro_5",
+                    "images": [
+                        {
+                            "image": {
+                                "$img": "images/visit-ribbon01.png",
+                                "alt": ""
+                            },
+                            "style": "width:90%; top:150%;",
+                            "css_class": "uk-position-top-left uk-visible@l"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/visit-ribbon02.png",
+                                "alt": ""
+                            },
+                            "style": "width:20%; top:-100px;",
+                            "css_class": "uk-position-top-right uk-visible@l"
+                        }
+                    ],
+                    "heading": "Something for Everyone",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1000;",
+                            "image": {
+                                "$img": "images/icon1.svg",
+                                "alt": ""
+                            },
+                            "text": "Dine"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1350;",
+                            "image": {
+                                "$img": "images/icon2.svg",
+                                "alt": ""
+                            },
+                            "text": "Skate"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1700;",
+                            "image": {
+                                "$img": "images/icon3.svg",
+                                "alt": ""
+                            },
+                            "text": "Stay"
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 2050;",
+                            "image": {
+                                "$img": "images/icon4.svg",
+                                "alt": ""
+                            },
+                            "text": "Celebrate"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "dine_with_us",
+                    "heading": "Dine With Us",
+                    "text": "<p>Grab a bite, meet up with friends and gather around the table.</p>",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1500;",
+                            "image": {
+                                "$img": "images/hero-dine.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1850;",
+                            "image": {
+                                "$img": "images/home-3.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/carosel-1.jpg",
+                        "alt": ""
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "Dining Options",
+                            "url": "{{page:dine}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "skate_with_us",
+                    "heading": "Skate With Us",
+                    "text": "<p>Lace up at The Rink for open skate, family nights and birthday parties.</p>",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1500;",
+                            "image": {
+                                "$img": "images/section-rink.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1850;",
+                            "image": {
+                                "$img": "images/carosel-2.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/skate-hero.jpg",
+                        "alt": ""
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "Skate With Us",
+                            "url": "{{page:skate}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "stay_with_us",
+                    "heading": "Stay With Us",
+                    "text": "<p>Rest up at Best Western Plus The Inn and Suites at Franciscan Square.</p>",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1500;",
+                            "image": {
+                                "$img": "images/inn-11.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1850;",
+                            "image": {
+                                "$img": "images/Inn 5.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/pool.jpeg",
+                        "alt": ""
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "Stay With Us",
+                            "url": "{{page:stay}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "happenings_at_the_square",
+                    "heading": "Happenings at The Square",
+                    "text": "<p>Seasonal celebrations, family nights and community events all year long.</p>",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1500;",
+                            "image": {
+                                "$img": "images/home-1.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1850;",
+                            "image": {
+                                "$img": "images/home-2.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/fs-hero.jpg",
+                        "alt": ""
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "Upcoming Events",
+                            "url": "{{page:events}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "franciscan_university",
+                    "heading": "Franciscan University",
+                    "text": "<p>Located across the street from the University&rsquo;s lower campus entrance&mdash;the perfect home base for campus visits.</p>",
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1500;",
+                            "image": {
+                                "$img": "images/fus.jpg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "animation": "cls: uk-animation-fade; delay: 1850;",
+                            "image": {
+                                "$img": "images/campus-ourstory.jpg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/people-tenant.jpg",
+                        "alt": ""
+                    },
+                    "link": {
+                        "$link": {
+                            "title": "University Connection",
+                            "url": "{{page:campus}}"
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}

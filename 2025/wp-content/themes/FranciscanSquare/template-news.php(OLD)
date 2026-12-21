@@ -1,0 +1,117 @@
+<?php /* Template Name: News */ get_header(); ?>
+
+<!-- Hero
+================================================== -->
+<div class="uk-section uk-position-relative uk-background-cover hero" style="background-image: url('<?php echo get_template_directory_uri(); ?>/images/news-hero.jpg'); background-size: cover; background-position: center; min-height: 500px;">
+
+	<div class="hero-overlay uk-position-absolute uk-width-1-1 uk-height-1-1" style="background: linear-gradient(to right, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0)); z-index: 2;"></div>
+</div>
+
+
+<!-- Filter News
+================================================== -->
+<div class="uk-section uk-section-default">
+	<div class="uk-container">
+		<h1 class="uk-text-center uk-margin-bottom uk-text-primary">Your Next Great Memory Awaits</h1>
+		
+		<p class="uk-text-center uk-align-center uk-margin-bottom uk-width-3-4@m">The place for families, friends, and yet-to-be friends.</p>
+		
+		<p class="uk-text-center uk-align-center uk-margin-bottom uk-width-3-5@m">There’s always something fun going on at Franciscan Square. Here’s where you can easily stay in the loop and see how to make the most of your visit.</p>
+	</div>
+	<div class="uk-container uk-margin-large-top" uk-filter="target: .js-filter">
+		<!-- Filter List -->
+		<ul class="uk-flex uk-flex-center uk-flex-middle uk-flex-wrap uk-subnav filter-nav">
+			<li uk-filter-control><a href="#">All</a></li>
+			<li uk-filter-control="[data-category='events']"><a href="#">Events</a></li>
+			<li uk-filter-control="[data-category='shopping']"><a href="#">Shopping</a></li>
+			<li uk-filter-control="[data-category='dining']"><a href="#">Dining</a></li>
+			<li uk-filter-control="[data-category='rink']"><a href="#">The Rink</a></li>
+			<li uk-filter-control="[data-category='things']"><a href="#">Things to Do</a></li>
+		</ul>
+		
+		<!-- Content Section -->
+		<ul class="uk-margin-large-top js-filter">
+			<!-- Events Content -->
+			<li data-category="events">
+				<div class="uk-grid-large uk-flex-middle uk-margin-bottom" uk-grid>
+					<div class="uk-width-1-2@m">
+						<img src="<?php echo get_template_directory_uri(); ?>/images/placeholder-news.jpg" alt="Description" class="uk-width-1-1">
+					</div>
+					<div class="uk-width-1-2@m">
+						<h2>The History and Vision of Franciscan Square</h2>
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore.</p>
+						<a href="#" class="read-more">READ MORE</a>
+					</div>
+				</div>
+			</li>
+	
+			<!-- Shopping Content -->
+			<li data-category="shopping">
+				<div class="uk-grid-large uk-flex-middle uk-margin-bottom" uk-grid>
+					<div class="uk-width-1-2@m">
+						<img src="<?php echo get_template_directory_uri(); ?>/images/placeholder-news.jpg" alt="Description" class="uk-width-1-1">
+					</div>
+					<div class="uk-width-1-2@m">
+						<h2>Seasonal Events and Festivities You Can’t Miss at the Square</h2>
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore.</p>
+						<a href="#" class="read-more">READ MORE</a>
+					</div>
+				</div>
+			</li>
+			<!-- 2nd Events Content -->
+			<li data-category="events">
+				<div class="uk-grid-large uk-flex-middle uk-margin-bottom" uk-grid>
+					<div class="uk-width-1-2@m">
+						<img src="<?php echo get_template_directory_uri(); ?>/images/placeholder-news.jpg" alt="Description" class="uk-width-1-1">
+					</div>
+					<div class="uk-width-1-2@m">
+						<h2>A Local’s Guide to Things to Do in Steubenville, OH</h2>
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore.</p>
+						<a href="#" class="read-more">READ MORE</a>
+					</div>
+				</div>
+			</li>
+			<!-- Dining Content -->
+			<li data-category="dining">
+				<div class="uk-grid-large uk-flex-middle uk-margin-bottom" uk-grid>
+					<div class="uk-width-1-2@m">
+						<img src="<?php echo get_template_directory_uri(); ?>/images/placeholder-news.jpg" alt="Description" class="uk-width-1-1">
+					</div>
+					<div class="uk-width-1-2@m">
+						<h2>What’s Happening This Month: Upcoming Events at Franciscan Square</h2>
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore.</p>
+						<a href="#" class="read-more">READ MORE</a>
+					</div>
+				</div>
+			</li>
+			<!-- Rink Content -->
+			<li data-category="rink">
+				<div class="uk-grid-large uk-flex-middle uk-margin-bottom" uk-grid>
+					<div class="uk-width-1-2@m">
+						<img src="<?php echo get_template_directory_uri(); ?>/images/placeholder-news.jpg" alt="Description" class="uk-width-1-1">
+					</div>
+					<div class="uk-width-1-2@m">
+						<h2>The Rink at the Square</h2>
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore.</p>
+						<a href="#" class="read-more">READ MORE</a>
+					</div>
+				</div>
+			</li>
+			<!-- Things to Do Content -->
+			<li data-category="things">
+				<div class="uk-grid-large uk-flex-middle uk-margin-bottom" uk-grid>
+					<div class="uk-width-1-2@m">
+						<img src="<?php echo get_template_directory_uri(); ?>/images/placeholder-news.jpg" alt="Description" class="uk-width-1-1">
+					</div>
+					<div class="uk-width-1-2@m">
+						<h2>More things at the Square</h2>
+						<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore.</p>
+						<a href="#" class="read-more">READ MORE</a>
+					</div>
+				</div>
+			</li>
+		</ul>
+	</div>
+</div>
+
+<?php get_footer(); ?>

@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Basic Page Needs
+	================================================== -->
+	<meta charset="utf-8">
+	<title>Home | Franciscan Square</title>
+	<meta name="description" content="Restaurants, shops, residences, a place to stay and a seasonal ice rink, all together at Franciscan Square.">
+
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-5819863-13"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'UA-5819863-13');
+	</script>
+
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-P4HN7HHJ');</script>
+	<!-- End Google Tag Manager -->
+
+	<!-- Meta Pixel Code -->
+	<script>
+	!function(f,b,e,v,n,t,s)
+	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+	n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+	if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+	n.queue=[];t=b.createElement(e);t.async=!0;
+	t.src=v;s=b.getElementsByTagName(e)[0];
+	s.parentNode.insertBefore(t,s)}(window, document,'script',
+	'https://connect.facebook.net/en_US/fbevents.js');
+	fbq('init', '1589281245006215');
+	fbq('track', 'PageView');
+	</script>
+	<!-- End Meta Pixel Code -->
+
+	<!-- Mobile Specific Metas
+	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+
+	<!-- CSS & Scripts
+	================================================== -->
+	<link rel="stylesheet" href="css/uikit.min.css">
+	<link rel="stylesheet" href="css/layout.css">
+	<script src="js/jquery.js"></script>
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+</head>
+<body>
+
+<!-- Header
+================================================== -->
+<header class="header uk-background-default" uk-sticky="top: 200; animation: uk-animation-slide-top">
+	<div class="uk-container">
+		<div class="uk-grid-small uk-flex-middle" uk-grid>
+			<div class="uk-width-auto">
+				<a href="index.html">
+					<img src="images/FS-logo.png" class="logo" alt="Franciscan Square">
+				</a>
+			</div>
+
+			<div class="uk-width-expand">
+				<nav class="uk-navbar-container uk-navbar-transparent uk-visible@l">
+					<div uk-navbar>
+						<div class="uk-navbar-center">
+							<ul class="uk-navbar-nav">
+								<li><a href="dine.html" title="Dine With Us">Dine With Us</a></li>
+								<li><a href="skate.html" title="Skate With Us">Skate With Us</a></li>
+								<li><a href="stay.html" title="Stay With Us">Stay With Us</a></li>
+								<li><a href="visit.html" title="Plan Your Visit">Plan Your Visit</a></li>
+								<li style="border-left:1px solid #ddd;">
+									<a href="#" title="About Us">About Us <span uk-icon="chevron-down"></span></a>
+									<div class="uk-navbar-dropdown">
+										<ul class="uk-nav uk-navbar-dropdown-nav">
+											<li><a href="events.html" title="Happenings at The Square">Happenings at The Square</a></li>
+											<li><a href="campus.html" title="University Connection">University Connection</a></li>
+											<li><a href="tenants.html" title="Grow With Us">Grow With Us</a></li>
+											<li><a href="residential.html" title="Live Here">Live Here</a></li>
+											<li><a href="news.html" title="News">News</a></li>
+											<li><a href="contact.html" title="Connect With Us">Connect With Us</a></li>
+										</ul>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</nav>
+
+				<a href="#" uk-toggle="target: #mobile-menu" class="uk-navbar-toggle uk-hidden@l uk-align-right" aria-label="Open menu">
+					<span uk-navbar-toggle-icon></span>
+				</a>
+			</div>
+
+			<!-- Social Icons (Desktop) -->
+			<div class="uk-width-auto uk-visible@l">
+				<a href="https://www.facebook.com/franciscansquare" target="_blank" title="Facebook" style="color:var(--text);">
+					<span uk-icon="icon: facebook; ratio: 1.5"></span>
+				</a>
+				<a href="https://www.instagram.com/franciscansquare/" target="_blank" title="Instagram" style="color:var(--text);">
+					<span uk-icon="icon: instagram; ratio: 1.5"></span>
+				</a>
+			</div>
+		</div>
+	</div>
+</header>
+
+<!-- Offcanvas Mobile Menu -->
+<div id="mobile-menu" uk-offcanvas="overlay: true">
+	<div class="uk-offcanvas-bar" style="background-color:#467;">
+		<button class="uk-offcanvas-close" type="button" uk-close></button>
+
+		<!-- Mobile Navigation Links -->
+		<ul class="uk-nav uk-nav-default" uk-nav>
+			<li><a href="index.html" title="Home">Home</a></li>
+			<li><a href="dine.html" title="Dine With Us">Dine With Us</a></li>
+			<li><a href="skate.html" title="Skate With Us">Skate With Us</a></li>
+			<li><a href="stay.html" title="Stay With Us">Stay With Us</a></li>
+			<li><a href="visit.html" title="Plan Your Visit">Plan Your Visit</a></li>
+			<li class="uk-nav-divider"></li>
+			<li class="uk-parent">
+				<a href="#">About Us <span uk-nav-parent-icon></span></a>
+				<ul class="uk-nav-sub">
+					<li><a href="events.html" title="Happenings at The Square">Happenings at The Square</a></li>
+					<li><a href="campus.html" title="University Connection">University Connection</a></li>
+					<li><a href="tenants.html" title="Grow With Us">Grow With Us</a></li>
+					<li><a href="residential.html" title="Live Here">Live Here</a></li>
+					<li><a href="news.html" title="News">News</a></li>
+					<li><a href="contact.html" title="Connect With Us">Connect With Us</a></li>
+				</ul>
+			</li>
+		</ul>
+
+		<!-- Mobile Social Icons -->
+		<div class="uk-margin-top">
+			<a href="https://www.facebook.com/franciscansquare" class="uk-icon-button uk-margin-small-right" style="color:var(--light);" uk-icon="facebook" target="_blank" rel="noopener noreferrer" title="Facebook"></a>
+			<a href="https://www.instagram.com/franciscansquare/" class="uk-icon-button" style="color:var(--light);" uk-icon="instagram" target="_blank" rel="noopener noreferrer" title="Instagram"></a>
+		</div>
+	</div>
+</div>
+
+<div id="top"></div>
+
+<!-- Hero
+================================================== -->
+<div class="hero uk-section uk-section-large uk-background-cover" style="background-image: url('images/hero.jpg');" role="img" aria-label="Friends gathering at Franciscan Square">
+	<div class="uk-container uk-position-relative">
+
+		<div class="uk-width-1-2@m uk-text-contrast">
+			<h1 class="uk-display-inline-block headline" uk-scrollspy="cls: uk-animation-fade; delay: 500;"><em>Gather around.</em><br>Franciscan Square</h1>
+			
+			<div class="uk-width-4-5@m uk-margin-top" uk-scrollspy="cls: uk-animation-fade; delay: 1000;">
+				<p>Dining, skating, celebrations and a place to stay&mdash;all steps from Franciscan University. The place for families, friends, and yet-to-be friends.</p>
+			</div>
+			<div class="uk-grid-small uk-child-width-auto uk-margin" uk-scrollspy="cls: uk-animation-fade; delay: 1500;" uk-grid>
+				<div><a href="visit.html" class="uk-button uk-button-contrast" title="Plan Your Visit">Plan Your Visit</a></div>
+				<div><a href="events.html" class="uk-button uk-button-contrast" title="Upcoming Events">Upcoming Events</a></div>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+<!-- Intro
+================================================== -->
+<div class="uk-section uk-position-relative">
+
+	<img src="images/home-ribbon01.png" class="uk-position-top-left uk-visible@l" style="width:100%; top:80%; z-index:1;" alt="">
+
+	<div class="uk-container uk-container-small uk-position-relative uk-position-z-index">
+
+		<h2 class="uk-text-center uk-text-primary" uk-scrollspy="cls: uk-animation-fade; delay: 500;">Where Will You Start?</h2>
+		<p class="uk-text-center uk-text-uppercase uk-text-primary w600 font8" uk-scrollspy="cls: uk-animation-fade; delay: 1000;">Dine &middot; Skate &middot; Stay &middot; Celebrate</p>
+
+		<br>
+
+		<div class="uk-child-width-1-4@m uk-child-width-1-2 uk-text-center" uk-grid>
+			<div uk-scrollspy="cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 1000;">
+				<a href="dine.html" class="uk-link-reset"><img src="images/icon1.svg" style="height:90px;" alt="">
+				<p class="uk-text-center uk-text-uppercase uk-text-primary w600 font8">Dine With Us</p></a>
+			</div>
+			<div uk-scrollspy="cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 1350;">
+				<a href="skate.html" class="uk-link-reset"><img src="images/icon2.svg" style="height:90px;" alt="">
+				<p class="uk-text-center uk-text-uppercase uk-text-primary w600 font8">Skate With Us</p></a>
+			</div>
+			<div uk-scrollspy="cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 1700;">
+				<a href="stay.html" class="uk-link-reset"><img src="images/icon3.svg" style="height:90px;" alt="">
+				<p class="uk-text-center uk-text-uppercase uk-text-primary w600 font8">Stay With Us</p></a>
+			</div>
+			<div uk-scrollspy="cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 2050;">
+				<a href="events.html" class="uk-link-reset"><img src="images/icon4.svg" style="height:90px;" alt="">
+				<p class="uk-text-center uk-text-uppercase uk-text-primary w600 font8">Celebrate With Us</p></a>
+			</div>
+		</div>
+
+		<div class="uk-text-center uk-margin-large-top" uk-scrollspy="cls: uk-animation-fade; delay: 1000;">
+			<a href="visit.html" class="uk-button uk-button-primary" title="Plan Your Visit">Plan Your Visit</a>
+		</div>
+	</div>
+
+	<img src="images/home01.png" class="uk-position-top-left uk-visible@l home-photo01" alt="">
+	<img src="images/home02.png" class="uk-position-bottom-right uk-visible@l home-photo02" alt="">
+</div>
+
+
+<!-- Upcoming Events
+================================================== -->
+<div class="uk-section uk-section-primary uk-padding-remove">
+	<div class="uk-container uk-position-relative uk-position-z-index">
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-3-5@s uk-width-1-2@l">
+				<div class="uk-text-contrast uk-padding">
+					<h2 uk-scrollspy="cls: uk-animation-fade; delay: 500;">Happenings at The Square</h2>
+					<div class="font8" uk-scrollspy="cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 1000;">
+						<p>There&rsquo;s always something fun going on at Franciscan Square&mdash;family nights at The Rink, seasonal celebrations and community gatherings all year long.</p>
+					</div>
+					<p uk-scrollspy="cls: uk-animation-fade; delay: 1500;">
+						<a href="events.html" class="uk-button uk-button-contrast" title="See Upcoming Events">See Upcoming Events</a>
+					</p>
+				</div>
+			</div>
+			<div class="uk-width-expand@s uk-flex-first@s">
+				<img src="images/img-events.png" alt="Child celebrating at an event" class="uk-width-4-5@m" style="position: relative; top: 0; margin-bottom: -50px;">
+			</div>
+		</div>
+
+	</div>
+</div>
+
+<!-- Slider
+================================================== -->
+<div class="uk-section uk-section-large uk-position-relative uk-text-center uk-text-primary">
+	<img src="images/home-ribbon02.png" class="uk-position-top-right uk-visible@l" style="width:30%; top:80%; z-index:1" alt="">
+
+	<div class="uk-container uk-position-relative uk-position-z-index">
+		<h2 uk-scrollspy="cls: uk-animation-fade; delay: 500;">Your Next Great Memory Awaits</h2>
+		<p uk-scrollspy="cls: uk-animation-fade; delay: 1000;">Good food, good friends and good times&mdash;right in the heart of Steubenville.</p>
+	</div>
+
+	<div class="uk-position-relative uk-visible-toggle uk-margin-large" style="z-index:1" tabindex="-1" uk-slider="center: true; finite: false;">
+		<ul class="uk-slider-items uk-grid slider-container">
+			<li class="uk-width-3-5">
+				<div class="uk-cover-container">
+					<canvas width="1200" height="600"></canvas>
+					<img src="images/carosel-1.jpg" alt="Friends dining on the patio" uk-cover>
+				</div>
+				<h2 class="uk-margin-small">Dine</h2>
+				<div>Grab a bite and gather around the table.</div>
+			</li>
+			<li class="uk-width-3-5">
+				<div class="uk-cover-container">
+					<canvas width="1200" height="600"></canvas>
+					<img src="images/carosel-2.jpg" alt="Skaters at The Rink" uk-cover>
+				</div>
+				<h2 class="uk-margin-small">Skate</h2>
+				<div>Lace up at The Rink at Franciscan Square.</div>
+			</li>
+			<li class="uk-width-3-5">
+				<div class="uk-cover-container">
+					<canvas width="1200" height="600"></canvas>
+					<img src="images/carosel-3.jpg" alt="Father and son sharing a meal" uk-cover>
+				</div>
+				<h2 class="uk-margin-small">Celebrate</h2>
+				<div>Make the moments that matter.</div>
+			</li>
+		</ul>
+
+		<div class="uk-position-bottom-center" style="width:60%;">
+			<a class="uk-position-bottom-left uk-text-primary" href="#" uk-slider-item="previous" aria-label="Previous"><span uk-icon="icon: arrow-left; ratio: 1.5"></span></a>
+			<a class="uk-position-bottom-right uk-text-primary" href="#" uk-slider-item="next" aria-label="Next"><span uk-icon="icon: arrow-right; ratio: 1.5"></span></a>
+		</div>
+	</div>
+</div>
+
+
+<!-- Numbers
+================================================== -->
+<div class="uk-section uk-position-relative uk-background-cover" style="background-image: url('images/background-home-img.jpg');">
+	<div class="uk-container uk-container-small">
+
+		<h2 class="uk-text-center uk-text-primary" uk-scrollspy="cls: uk-animation-fade; delay: 500;">Plan Your Perfect Day</h2>
+
+		<div class="uk-child-width-1-3@m uk-text-center uk-margin-large-top uk-text-primary" uk-scrollspy="cls: uk-animation-fade uk-animation-slide-bottom-small; delay: 1000;" uk-grid>
+			<div class="high-z-index">
+				<div class="uk-h1 uk-margin-remove">1</div>
+				<h3 class="uk-margin-small">Dine</h3>
+				<p class="font8 uk-margin-small">Start with a meal at one of our restaurants.</p>
+			</div>
+			<div class="high-z-index">
+				<div class="uk-h1 uk-margin-remove">2</div>
+				<h3 class="uk-margin-small">Skate</h3>
+				<p class="font8 uk-margin-small">Take a spin around The Rink.</p>
+			</div>
+			<div class="high-z-index">
+				<div class="uk-h1 uk-margin-remove">3</div>
+				<h3 class="uk-margin-small">Stay</h3>
+				<p class="font8 uk-margin-small">Rest up at The Inn and do it all again.</p>
+			</div>
+		</div>
+
+		<div class="uk-margin-large-top uk-text-center">
+			<a href="visit.html" class="uk-button uk-button-primary" title="Plan Your Visit">Plan Your Visit</a>
+		</div>
+	</div>
+	<img src="images/home03.png" class="uk-position-center-left uk-visible@l home-photo03" alt="">
+	<img src="images/home02.png" class="uk-position-bottom-right uk-visible@l home-photo04" alt="">
+</div>
+
+
+<!-- Reviews
+================================================== -->
+<div class="uk-section uk-section-default">
+	<div class="uk-container">
+
+		<h2 class="uk-text-center uk-text-primary" uk-scrollspy="cls: uk-animation-fade; delay: 500;">Good Times at The Square</h2>
+
+		<div style="height:100px;"></div>
+
+		<div class="uk-child-width-1-3@m uk-text-center" uk-grid uk-height-match="target: > div > .uk-card > .uk-card-body">
+			<div>
+				<div class="uk-card reviews-card">
+					<div class="uk-card-body">
+						<img src="images/goodtimes-1.png" alt="" class="uk-border-circle reviews-card-img">
+						<p class="font8 lh3">Lorem ipsum dolor sit amet.</p>
+					</div>
+					<div class="uk-card-footer"><span class="reviews-card-footer">&#9733; &#9733; &#9733;</span></div>
+				</div>
+			</div>
+			<div>
+				<div class="uk-card reviews-card">
+					<div class="uk-card-body">
+						<img src="images/goodtimes-2.png" alt="" class="uk-border-circle reviews-card-img">
+						<p class="font8 lh3">Lorem ipsum dolor sit amet.</p>
+					</div>
+					<div class="uk-card-footer"><span class="reviews-card-footer">&#9733; &#9733; &#9733;</span></div>
+				</div>
+			</div>
+			<div>
+				<div class="uk-card reviews-card">
+					<div class="uk-card-body">
+						<img src="images/goodtimes-3.png" alt="" class="uk-border-circle reviews-card-img">
+						<p class="font8 lh3">Lorem ipsum dolor sit amet.</p>
+					</div>
+					<div class="uk-card-footer"><span class="reviews-card-footer">&#9733; &#9733; &#9733;</span></div>
+				</div>
+			</div>
+		</div>
+
+		<div class="uk-margin-large-top uk-text-center">
+			<a href="visit.html" class="uk-button uk-button-primary" title="Plan Your Visit">Plan Your Visit</a>
+		</div>
+
+	</div>
+</div>
+
+<!-- FAQ
+================================================== -->
+<div class="uk-section uk-section-large uk-section-blue">
+	<div class="uk-container uk-container-small">
+
+		<h2 class="uk-text-center" uk-scrollspy="cls: uk-animation-fade; delay: 500;">Frequently Asked Questions</h2>
+		
+		<ul class="uk-margin-large uk-light" uk-accordion>
+			<li>
+				<a class="uk-accordion-title" href="#">Where is Franciscan Square?</a>
+				<div class="uk-accordion-content">
+					<p>Franciscan Square is located at 200 Franciscan Square, Steubenville, OH 43952&mdash;across the street from the lower campus entrance of Franciscan University of Steubenville.</p>
+				</div>
+			</li>
+			<li>
+				<a class="uk-accordion-title" href="#">Is there parking?</a>
+				<div class="uk-accordion-content">
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+				</div>
+			</li>
+			<li>
+				<a class="uk-accordion-title" href="#">When is The Rink open?</a>
+				<div class="uk-accordion-content">
+					<p>The Rink is open seasonally while weather allows. Visit the <a href="skate.html">Skate With Us</a> page for hours, admission and booking.</p>
+				</div>
+			</li>
+			<li>
+				<a class="uk-accordion-title" href="#">How do I book a room at The Inn?</a>
+				<div class="uk-accordion-content">
+					<p>Book online with <a href="https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&amp;ssob=BLBWI0004G&amp;cid=BLBWI0004G:google:gmb:36171" target="_blank" rel="noopener">Best Western</a>, call the hotel directly at <a href="tel:7407928050">740.792.8050</a>, or call reservations at <a href="tel:18007807234">1.800.780.7234</a>.</p>
+				</div>
+			</li>
+		</ul>
+
+	</div>
+</div>
+
+<!-- Bottom
+================================================== -->
+<div class="uk-container-expand">
+	<div class="uk-grid-collapse uk-child-width-1-6" uk-grid>
+		<div>
+			<div class="uk-cover-container">
+				<canvas width="300" height="300"></canvas>
+				<img src="images/bottom1.jpg" alt="" uk-cover>
+			</div>
+		</div>
+		<div>
+			<div class="uk-cover-container">
+				<canvas width="300" height="300"></canvas>
+				<img src="images/bottom2.jpg" alt="" uk-cover>
+			</div>
+		</div>
+		<div>
+			<div class="uk-cover-container">
+				<canvas width="300" height="300"></canvas>
+				<img src="images/bottom3.jpg" alt="" uk-cover>
+			</div>
+		</div>
+		<div>
+			<div class="uk-cover-container">
+				<canvas width="300" height="300"></canvas>
+				<img src="images/bottom4.jpg" alt="" uk-cover>
+			</div>
+		</div>
+		<div>
+			<div class="uk-cover-container">
+				<canvas width="300" height="300"></canvas>
+				<img src="images/bottom5.jpg" alt="" uk-cover>
+			</div>
+		</div>
+		<div>
+			<div class="uk-cover-container">
+				<canvas width="300" height="300"></canvas>
+				<img src="images/bottom6.jpg" alt="" uk-cover>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Footer
+================================================== -->
+<div class="footer uk-section uk-section-primary uk-section-small">
+	<div class="uk-container">
+
+		<!-- Desktop -->
+		<div class="uk-visible@m" uk-grid>
+			<div class="uk-width-auto@m">
+				<img src="images/footer-logo-vertical.png" class="footer-logo" alt="Franciscan Square">
+			</div>
+
+			<div class="uk-width-expand@m">
+				<div class="uk-child-width-auto@m uk-child-width-1-1" uk-grid>
+					<div>
+						<h3>Dining</h3>
+						<ul class="uk-list">
+							<li><a href="dine.html" title="Dine With Us">Dine With Us</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>The Inn</h3>
+						<ul class="uk-list">
+							<li><a href="stay.html" title="Stay With Us">Stay With Us</a></li>
+							<li><a href="https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&amp;ssob=BLBWI0004G&amp;cid=BLBWI0004G:google:gmb:36171" target="_blank" rel="noopener" title="Best Western">Best Western Plus The Inn <br>and Suites at Franciscan Square</a></li>
+							<li>Direct: <a href="tel:7407928050" title="740.792.8050">740.792.8050</a></li>
+							<li>Reservations: <a href="tel:18007807234" title="1.800.780.7234">1.800.780.7234</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>Events</h3>
+						<ul class="uk-list">
+							<li><a href="visit.html" title="Plan Your Stay">Plan Your Stay</a></li>
+							<li><a href="events.html" title="Upcoming Events">Upcoming Events</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>Expansion</h3>
+						<ul class="uk-list">
+							<li><a href="tenants.html" title="Tenant Spaces">Tenant Spaces</a></li>
+							<li><a href="residential.html" title="Residential">Residential</a></li>
+							<li>Direct: <a href="tel:7402845853" title="740.284.5853">740.284.5853</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>The Rink</h3>
+						<ul class="uk-list">
+							<li><a href="skate.html" title="Skate With Us">Skate With Us</a></li>
+							<li>Direct: <a href="tel:7402845853" title="740.284.5853">740.284.5853</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Mobile -->
+		<div class="uk-text-center uk-hidden@m" uk-grid>
+			<div class="uk-width-auto@m">
+				<img src="images/footer-logo-vertical.png" class="footer-logo" alt="Franciscan Square">
+			</div>
+
+			<div class="uk-width-expand@m">
+				<div class="uk-child-width-auto@m uk-child-width-1-1" uk-grid>
+					<div>
+						<h3>Dining</h3>
+						<ul class="uk-list">
+							<li><a href="dine.html" title="Dine With Us">Dine With Us</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>The Inn</h3>
+						<ul class="uk-list">
+							<li><a href="stay.html" title="Stay With Us">Stay With Us</a></li>
+							<li><a href="https://www.bestwestern.com/en_US/book/hotel-rooms.36171.html?iata=00171880&amp;ssob=BLBWI0004G&amp;cid=BLBWI0004G:google:gmb:36171" target="_blank" rel="noopener" title="Best Western">Best Western Plus The Inn <br>and Suites at Franciscan Square</a></li>
+							<li>Direct: <a href="tel:7407928050" title="740.792.8050">740.792.8050</a></li>
+							<li>Reservations: <a href="tel:18007807234" title="1.800.780.7234">1.800.780.7234</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>Events</h3>
+						<ul class="uk-list">
+							<li><a href="visit.html" title="Plan Your Stay">Plan Your Stay</a></li>
+							<li><a href="events.html" title="Upcoming Events">Upcoming Events</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>Expansion</h3>
+						<ul class="uk-list">
+							<li><a href="tenants.html" title="Tenant Spaces">Tenant Spaces</a></li>
+							<li><a href="residential.html" title="Residential">Residential</a></li>
+							<li>Direct: <a href="tel:7402845853" title="740.284.5853">740.284.5853</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3>The Rink</h3>
+						<ul class="uk-list">
+							<li><a href="skate.html" title="Skate With Us">Skate With Us</a></li>
+							<li>Direct: <a href="tel:7402845853" title="740.284.5853">740.284.5853</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Social & Address -->
+		<div class="uk-flex uk-flex-middle uk-flex-center uk-text-small uk-margin-top">
+			<div class="uk-flex uk-flex-middle uk-flex-center uk-flex-wrap" style="gap: 12px;">
+				<a href="https://www.facebook.com/franciscansquare" class="social-icon-footer" uk-icon="icon: facebook; ratio: 1.2" target="_blank" rel="noopener noreferrer" title="Facebook"></a>
+				<a href="https://www.instagram.com/franciscansquare/" class="social-icon-footer" uk-icon="icon: instagram; ratio: 1.2" target="_blank" rel="noopener noreferrer" title="Instagram"></a>
+				<span>|</span>
+				<a class="uk-link-reset" href="https://maps.app.goo.gl/pdsCTQUfk4LPevFt5" target="_blank" rel="noopener" title="200 Franciscan Square, Steubenville, OH 43952 USA">
+					200 Franciscan Square, Steubenville, OH 43952 USA
+				</a>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- Copyright -->
+<div class="uk-background-primary uk-text-contrast uk-text-center font8">
+	<div style="background:rgba(0,0,0,0.3); padding:5px 10px;">
+		Copyright <span data-year>2026</span> Franciscan Square | <a href="#" class="uk-link-reset" title="Privacy Policy">Privacy Policy</a> | <a href="https://frankelagency.com" class="uk-link-reset" target="_blank" rel="noopener" title="Frankel:">Site by Frankel:</a>
+	</div>
+</div>
+
+<script src="js/scripts.js"></script>
+
+</body>
+</html>
